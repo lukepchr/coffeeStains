@@ -325,6 +325,25 @@ background-size: cover;
   box-shadow: 0 0 40px 30px rgba(255,255,255,0.8);
 }
 
+#save {
+  position: relative;
+  max-width: 820px;
+  box-sizing: border-box;
+  margin: 15px auto;
+  padding: 12px 20px;
+  line-height: 1.5;
+  color: #333;
+  background-color: #fff3cf;
+  border: 1px solid gold;
+  border-radius: 10px;
+}
+
+@media (max-width: 920px) {
+  #save {
+    margin: 15px 30px;
+  }
+}
+
 #about h1 {
   font-size: 1.6em;
 }
