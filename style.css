@@ -300,3 +300,45 @@ background-size: cover;
   /* all the edit boxes go to the top */
 
 }
+
+/* text below the charts */
+#main {
+  width: 100%;
+}
+
+#about {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 20px 30px 60px;
+  text-align: left;
+  line-height: 1.5;
+  color: #333;
+  background-color: rgba(255,255,255,0.8);
+}
+
+#about h1 {
+  font-size: 1.6em;
+}
+
+#about h2 {
+  margin-top: 1.5em;
+  font-size: 1.1em;
+}
+
+#about a {
+  color: #333;
+  text-decoration: underline;
+}
+
+@media (min-width: 921px) {
+  .flex {
+    align-items: flex-start;
+  }
+  #sidebar {
+    position: sticky;
+    top: 0;
+  }
+  #flex {
+    min-height: 100vh;
+  }
+}

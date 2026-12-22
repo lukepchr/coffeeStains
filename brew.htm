@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <title>Coffee Brewing Chart Generator | Coffee Stains</title>
+  <meta name="description" content="Make a custom coffee brewing control chart for filter coffee. Set your own extraction and TDS targets, show coffee-to-water ratios and save the chart.">
+  <link rel="canonical" href="https://lukepchr.github.io/coffeeStains/brew.htm">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" type="text/css" href="style.css">
     <link rel="stylesheet" type="text/css" href="slider.css">
@@ -16,7 +20,7 @@
     <div id = "logo"> </div>
     <nav>
       <ul>
-        <li><a href="index.htm">espresso chart</a></li>
+        <li><a href="index.html">espresso chart</a></li>
         <li><b>brewing chart</b></li>
         <li><a href="tds.htm">TDS <span id = "calc">calculator</span></a></li>
       </ul>
@@ -24,10 +28,11 @@
 
     <div id = "footer"><small>&copy 2019 Luke Pochron</small></div>
 </div>
+  <div id="main">
   <div id="flex">
     <div class="container">
       <canvas id="canvas"></canvas>
-      <img src="#" id="jpgcanvas"></img>
+      <img src="#" id="jpgcanvas" alt="Coffee brewing control chart for filter coffee with extraction, TDS and coffee-to-water ratio lines">
     </div>
     <div class="container">
 
@@ -69,7 +74,19 @@
 
       </form>
 
+      </div>
+
     </div>
+
+    <section id="about">
+      <h1>Coffee brewing chart generator</h1>
+      <p>Make your own brewing control chart for filter coffee. Set the extraction and strength you're aiming for, give the target a name, and the chart redraws around it. Right-click the chart to save it as an image.</p>
+      <h2>How to read the chart</h2>
+      <p><b>Extraction</b>, along the bottom, is how much of the dry coffee ended up dissolved in the cup. Too little can taste sour and underdeveloped, too much can taste bitter. <b>TDS</b> (total dissolved solids), up the side, is the strength of the brew. The chart starts with the classic target of 18&ndash;22% extraction and 1.15&ndash;1.35% TDS.</p>
+      <h2>Coffee-to-water ratio</h2>
+      <p>The diagonal lines show grams of coffee per litre of water. Keep the same ratio, and changing the grind moves your brew along its line. To move to a different line, use more or less coffee.</p>
+      <p>Making espresso? Use the <a href="index.html">espresso brewing chart</a>, or work out your extraction with the <a href="tds.htm">TDS calculator</a>.</p>
+    </section>
 
   </div>
 

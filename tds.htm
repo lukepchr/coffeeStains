@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <!-- Does the refreshing work at all? -->
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <title>Coffee Extraction and TDS Calculator | Coffee Stains</title>
+  <meta name="description" content="Work out coffee extraction from dose, brew mass and TDS, or estimate brew mass from the water you used. Free calculator for filter coffee and espresso.">
+  <link rel="canonical" href="https://lukepchr.github.io/coffeeStains/tds.htm">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" type="text/css" href="style.css">
 </head>
@@ -15,7 +19,7 @@
     <div id = "logo"> </div>
     <nav>
       <ul>
-        <li><a href="index.htm">espresso chart</a></li>
+        <li><a href="index.html">espresso chart</a></li>
         <li><a href="brew.htm">brewing chart</a></li>
         <li><a href="tds.htm"><b>TDS <span id = "calc">calculator</span></b></a></li>
       </ul>
@@ -23,6 +27,7 @@
 
     <div id = "footer"><small>&copy 2019 Luke Pochron</small></div>
 </div>
+  <div id="main">
   <div id="flex">
 
     <div class="container">
@@ -66,13 +71,20 @@
 
       </form>
 
+      </div>
+
     </div>
+
+    <section id="about">
+      <h1>Coffee extraction and TDS calculator</h1>
+      <p>Extraction is the brew mass multiplied by TDS, divided by the dose. For example, 18 g of coffee making a 36 g espresso at 10% TDS is a 20% extraction.</p>
+      <p>For filter coffee you can enter the water you poured instead of weighing the brew. The calculator estimates the brew mass by assuming the grounds hold on to some water, usually about 1.2 g per gram of coffee. For espresso, clear that number and enter the weight of the drink.</p>
+      <p>Then see where your coffee lands on the <a href="index.html">espresso brewing chart</a> or the <a href="brew.htm">coffee brewing chart</a>.</p>
+    </section>
 
   </div>
 
 </div>
-
-
 
 </body>
 <script type="text/javascript" src="tds.js"></script>
