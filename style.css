@@ -127,21 +127,28 @@ nav {
 }
 
 #name1 {
-  background: darkseagreen;
+  background-color: darkseagreen;
 }
 
 #name2 {
-  background: gold;
+  background-color: gold;
 }
 
 #name3 {
-  background: powderblue;
+  background-color: powderblue;
 }
 
-/* pencil icon and dashed outline show that the name can be edited */
 #name4 {
-  background: gold url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19z M13.5 6.5l4 4'/%3E%3C/svg%3E") no-repeat right 7px center / 15px;
-  border: 1px dashed #8a6d00;
+  background-color: gold;
+}
+
+/* pencil icon and dashed outline show that the names can be edited */
+.level input.field {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19z M13.5 6.5l4 4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 7px center;
+  background-size: 15px;
+  border: 1px dashed rgba(0,0,0,0.5);
   box-shadow: none;
   box-sizing: border-box;
   width: 100%;
@@ -149,14 +156,35 @@ nav {
   padding-right: 28px;
 }
 
-#name4:hover {
-  background-color: #ffe34d;
+.level input.field:hover {
+  filter: brightness(1.08);
 }
 
-#name4:focus {
-  background-color: #fffbe6;
+.level input.field:focus {
+  background-color: #fffbe6 !important;
   border-style: solid;
   outline: 2px solid gold;
+}
+
+/* leave room for the checkbox next to the name */
+@media (min-width: 921px) {
+  .level input.field {
+    min-width: 158px;
+  }
+  .level .checkbox + input.field {
+    width: calc(100% - 30px);
+  }
+}
+
+/* three narrow boxes side by side on phones: smaller pencil so names fit */
+@media (max-width: 600px) {
+  .level .checkbox + input.field {
+    font-size: 12px;
+    padding-left: 3px;
+    padding-right: 14px;
+    background-position: right 2px center;
+    background-size: 11px;
+  }
 }
 
 #sidebar {

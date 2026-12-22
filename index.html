@@ -8,7 +8,7 @@
   <meta name="description" content="Free espresso chart generator. Set your own extraction and TDS ranges for ristretto, espresso and lungo, add Espresso Brew Formula lines and save the chart.">
   <link rel="canonical" href="https://lukepchr.github.io/coffeeStains/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" type="text/css" href="style.css?v=6">
+  <link rel="stylesheet" type="text/css" href="style.css?v=7">
   <link rel="stylesheet" type="text/css" href="slider.css">
 </head>
 
@@ -68,7 +68,7 @@
 
             <div class="level">
               <input id="espressobox2" type="checkbox" class="checkbox" name="active" checked />
-              <input type="text" class="field" name="Name" id="name2" value="Ristretto" required />
+              <input type="text" class="field" name="Name" id="name2" value="Ristretto" title="Click to rename" aria-label="Name of this drink" required />
             </div>
 
             <label for="maxextraction">
@@ -86,7 +86,7 @@
 
             <div class="level">
               <input id="espressobox1" type="checkbox" class="checkbox" name="active" checked />
-              <input type="text" name="Name" class="field" id="name1" value="Espresso" required />
+              <input type="text" name="Name" class="field" id="name1" value="Espresso" title="Click to rename" aria-label="Name of this drink" required />
             </div>
             <label for="maxextraction">
               <input type="number" class="field ext maxext" name="maxextraction1" min="14" max="25" value="21" required />max. extraction [%]</label>
@@ -105,7 +105,7 @@
 
             <div class="level">
               <input id="espressobox3" type="checkbox" class="checkbox" name="active" checked />
-              <input type="text" class="field" name="Name" id="name3" value="Lungo" required />
+              <input type="text" class="field" name="Name" id="name3" value="Lungo" title="Click to rename" aria-label="Name of this drink" required />
             </div>
 
             <label for="maxextraction">
