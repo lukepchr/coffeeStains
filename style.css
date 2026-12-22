@@ -363,12 +363,18 @@ background-size: cover;
 }
 
 @media (min-width: 921px) {
-  .flex {
-    align-items: flex-start;
+  /* no bounce past the ends of the page, so the sidebar stays put */
+  html {
+    overscroll-behavior-y: none;
   }
   #sidebar {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    width: 16.667vw;
+  }
+  #main {
+    margin-left: 16.667vw;
   }
   #flex {
     padding: 10px 0 30px;
