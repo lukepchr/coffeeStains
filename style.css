@@ -301,19 +301,28 @@ background-size: cover;
 
 }
 
-/* text below the charts */
+/* text above the charts */
 #main {
   width: 100%;
 }
 
+#sidebar {
+  z-index: 1;
+}
+
+#flex {
+  position: relative;
+}
+
 #about {
-  max-width: 620px;
+  max-width: 860px;
   margin: 0 auto;
-  padding: 20px 30px 60px;
+  padding: 25px 30px 10px;
   text-align: left;
   line-height: 1.5;
   color: #333;
   background-color: rgba(255,255,255,0.8);
+  box-shadow: 0 0 40px 30px rgba(255,255,255,0.8);
 }
 
 #about h1 {
@@ -321,8 +330,12 @@ background-size: cover;
 }
 
 #about h2 {
-  margin-top: 1.5em;
+  margin-top: 0.5em;
   font-size: 1.1em;
+}
+
+#about p {
+  margin: 0.6em 0;
 }
 
 #about a {
@@ -339,6 +352,11 @@ background-size: cover;
     top: 0;
   }
   #flex {
-    min-height: 100vh;
+    padding: 10px 0 30px;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
   }
 }
